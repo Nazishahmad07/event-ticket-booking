@@ -1,0 +1,12 @@
+{
+  "name": "event-ticket-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack event ticket booking application",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build"
+  }
+}

@@ -1,0 +1,1 @@
+Capture screenshots of the actual running application here before submission. Include the event listing, authentication, booking history and admin views. Do not use mock screenshots as evidence of a working deployment.

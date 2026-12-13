@@ -1,0 +1,2 @@
+const router=require('express').Router(); const c=require('../controllers/eventController'); const b=require('../controllers/bookingController'); const {protect,adminOnly}=require('../middleware/auth');
+router.use(protect); router.get('/search',c.search); router.get('/',c.list); router.post('/',adminOnly,c.create); router.put('/:id',adminOnly,c.update); router.delete('/:id',adminOnly,c.remove); router.post('/:id/book',b.book); router.post('/:id/add-seats',adminOnly,c.addSeats); module.exports=router;
